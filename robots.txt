@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://studios.duetright.com/sitemap.xml
